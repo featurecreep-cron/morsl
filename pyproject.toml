@@ -31,7 +31,7 @@ dependencies = [
     "python-slugify==9.2.0",
     "cachetools==7.3.5",
     "py-svg-hush==0.3.0",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
 ]
 
 [project.optional-dependencies]
