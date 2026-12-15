@@ -20,7 +20,7 @@ dependencies = [
     # optional tzdata-legacy package, so without it TZ=US/Eastern silently
     # resolves to UTC depending on the base image.
     "tzdata==2026.6",
-    "fastapi==0.165.1",
+    "fastapi==0.165.2",
     "uvicorn[standard]==0.55.0",
     "pydantic-settings==2.16.4",
     "python-multipart==0.0.34",
@@ -28,15 +28,15 @@ dependencies = [
     "defusedxml==0.7.1",
     "Pillow==13.0.0",
     "cairosvg==2.9.1",
-    "python-slugify==9.2.0",
-    "cachetools==8.0.0",
+    "python-slugify==9.2.1",
+    "cachetools==8.0.5",
     "py-svg-hush==0.3.0",
     "httpx==0.29.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "ruff==0.17.6",  # linter, formatter, import sort
+    "ruff==0.17.7",  # linter, formatter, import sort
     "mypy==2.4.1",
     "pre-commit==4.7.0",
     "colorlog==6.12.0",
