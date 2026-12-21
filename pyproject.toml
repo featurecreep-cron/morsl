@@ -23,7 +23,7 @@ dependencies = [
     "fastapi==0.167.0",
     "uvicorn[standard]==0.56.0",
     "pydantic-settings==2.16.4",
-    "python-multipart==0.0.34",
+    "python-multipart==0.0.36",
     "apscheduler==3.11.3",
     "defusedxml==0.7.1",
     "Pillow==13.0.0",
@@ -36,7 +36,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "ruff==0.17.7",  # linter, formatter, import sort
+    "ruff==0.17.8",  # linter, formatter, import sort
     "mypy==2.4.1",
     "pre-commit==4.7.0",
     "colorlog==6.12.0",
